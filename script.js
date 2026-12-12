@@ -1,18 +1,34 @@
 
-// OPEN THE WEBSITE
+
+// OPEN THE ROMANTIC ENVELOPE
 const openButton = document.getElementById("openButton");
 const mainContent = document.getElementById("mainContent");
+const envelope = document.getElementById("envelope");
 
 openButton.addEventListener("click", function () {
-    mainContent.classList.remove("hidden");
+    envelope.classList.add("open");
 
-    mainContent.scrollIntoView({
-        behavior: "smooth"
-    });
-
-    openButton.textContent = "Enjoy your surprise ♡";
+    openButton.textContent = "Opening your letter...";
     openButton.disabled = true;
+
+    setTimeout(function () {
+        mainContent.classList.remove("hidden");
+
+        mainContent.scrollIntoView({
+            behavior: "smooth"
+        });
+    }, 1000);
 });
+
+// OPEN THE FINAL GIFT
+const giftButton = document.getElementById("giftButton");
+const giftMessage = document.getElementById("giftMessage");
+
+giftButton.addEventListener("click", function () {
+    giftMessage.classList.remove("hidden");
+    giftButton.textContent = "Surprise opened ♡";
+});
+
 
 // OPEN THE FINAL GIFT
 const giftButton = document.getElementById("giftButton");
