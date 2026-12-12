@@ -1,4 +1,4 @@
-
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&display=swap');
 /* GENERAL SETTINGS */
 * {
     margin: 0;
@@ -126,7 +126,7 @@ button:hover {
 }
 
 /* ROMANTIC TYPOGRAPHY */
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&display=swap');
+
 
 body {
     font-family: 'DM Sans', sans-serif;
