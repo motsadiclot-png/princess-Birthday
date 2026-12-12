@@ -137,13 +137,14 @@ h1, h2 {
     font-weight: normal;
 }
 
+
 /* ENVELOPE DESIGN */
 .envelope {
     position: relative;
     width: 220px;
     height: 150px;
     margin: 35px auto;
-    cursor: pointer;
+    perspective: 800px;
 }
 
 .envelope-back {
@@ -151,6 +152,7 @@ h1, h2 {
     inset: 0;
     background: #d99aaa;
     border-radius: 5px;
+    z-index: 1;
 }
 
 .letter {
@@ -196,6 +198,7 @@ h1, h2 {
     color: white;
     font-size: 28px;
     z-index: 5;
+    transition: opacity 0.3s ease;
 }
 
 .envelope.open .envelope-flap {
@@ -203,9 +206,11 @@ h1, h2 {
 }
 
 .envelope.open .letter {
-    transform: translateY(-85px);
+    transform: translateY(-100px);
+    z-index: 6;
 }
 
-#openButton {
-    margin-top: 15px;
+.envelope.open .envelope-heart {
+    opacity: 0;
 }
+
