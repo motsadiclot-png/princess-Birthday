@@ -124,3 +124,88 @@ button:hover {
         grid-template-columns: 1fr;
     }
 }
+
+/* ROMANTIC TYPOGRAPHY */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&display=swap');
+
+body {
+    font-family: 'DM Sans', sans-serif;
+}
+
+h1, h2 {
+    font-family: 'Great Vibes', cursive;
+    font-weight: normal;
+}
+
+/* ENVELOPE DESIGN */
+.envelope {
+    position: relative;
+    width: 220px;
+    height: 150px;
+    margin: 35px auto;
+    cursor: pointer;
+}
+
+.envelope-back {
+    position: absolute;
+    inset: 0;
+    background: #d99aaa;
+    border-radius: 5px;
+}
+
+.letter {
+    position: absolute;
+    width: 85%;
+    height: 85%;
+    left: 7.5%;
+    bottom: 5%;
+    background: #fffaf8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #a65f75;
+    font-family: 'Great Vibes', cursive;
+    font-size: 24px;
+    transition: transform 0.8s ease;
+    z-index: 2;
+}
+
+.envelope-front {
+    position: absolute;
+    inset: 0;
+    background: #e9b6c3;
+    clip-path: polygon(0 0, 50% 65%, 100% 0, 100% 100%, 0 100%);
+    z-index: 3;
+}
+
+.envelope-flap {
+    position: absolute;
+    inset: 0;
+    background: #c98296;
+    clip-path: polygon(0 0, 100% 0, 50% 65%);
+    transform-origin: top;
+    transition: transform 0.7s ease;
+    z-index: 4;
+}
+
+.envelope-heart {
+    position: absolute;
+    top: 48%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 28px;
+    z-index: 5;
+}
+
+.envelope.open .envelope-flap {
+    transform: rotateX(180deg);
+}
+
+.envelope.open .letter {
+    transform: translateY(-85px);
+}
+
+#openButton {
+    margin-top: 15px;
+}
