@@ -1,4 +1,6 @@
+
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&display=swap');
+
 /* GENERAL SETTINGS */
 * {
     margin: 0;
@@ -6,10 +8,14 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    font-family: Georgia, serif;
-    background-color: #fff7f8;
-    color: #684b53;
+    font-family: 'DM Sans', sans-serif;
+    background-color: #fff9f8;
+    color: #75545e;
     line-height: 1.8;
     text-align: center;
 }
@@ -21,71 +27,87 @@ body {
     justify-content: center;
     align-items: center;
     padding: 30px;
-    background: linear-gradient(
-        135deg,
-        #f9dce3,
-        #fff1f3,
-        #f4cbd5
-    );
+    background:
+        radial-gradient(circle at 15% 20%, rgba(255,255,255,0.8), transparent 35%),
+        linear-gradient(135deg, #f8dce3, #fff4f3, #f4d0d9);
 }
 
 .hero-content {
     max-width: 650px;
+    width: 100%;
 }
 
 .small-heading {
-    font-family: Arial, sans-serif;
+    font-family: 'DM Sans', sans-serif;
     font-size: 11px;
     letter-spacing: 4px;
-    color: #a76d7e;
+    font-weight: 600;
+    color: #b07889;
     margin-bottom: 20px;
 }
 
+h1, h2 {
+    font-family: 'Great Vibes', cursive;
+    font-weight: normal;
+    color: #a35f76;
+}
+
 h1 {
-    font-size: clamp(42px, 9vw, 75px);
-    color: #96566b;
+    font-size: clamp(48px, 9vw, 78px);
     margin-bottom: 15px;
+    line-height: 1.2;
 }
 
 h2 {
-    font-size: 32px;
-    color: #96566b;
+    font-size: clamp(34px, 6vw, 46px);
     margin-bottom: 15px;
+    line-height: 1.3;
 }
 
 .intro {
-    font-size: 17px;
+    font-size: 16px;
     margin-bottom: 30px;
+    color: #84636c;
 }
 
 /* BUTTONS */
 button {
-    border: none;
-    background-color: #b87589;
+    border: 1px solid #d69aaa;
+    background: linear-gradient(135deg, #c9879a, #b87589);
     color: white;
-    padding: 14px 28px;
-    border-radius: 30px;
-    font-size: 15px;
+    padding: 14px 30px;
+    border-radius: 40px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    letter-spacing: 0.4px;
     cursor: pointer;
-    transition: 0.3s;
+    box-shadow: 0 6px 18px rgba(184, 117, 137, 0.18);
+    transition: all 0.3s ease;
 }
 
 button:hover {
-    background-color: #96566b;
+    background: #a9657b;
     transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(184, 117, 137, 0.25);
+}
+
+button:disabled {
+    opacity: 0.7;
+    cursor: default;
 }
 
 /* MAIN SECTIONS */
 .section {
-    max-width: 850px;
+    max-width: 900px;
     margin: auto;
-    padding: 90px 25px;
-    border-bottom: 1px solid #f0dce1;
+    padding: 100px 25px;
+    border-bottom: 1px solid #f2e1e4;
 }
 
 .section p {
     max-width: 650px;
     margin: 0 auto;
+    color: #84636c;
 }
 
 /* HIDDEN CONTENT */
@@ -93,24 +115,22 @@ button:hover {
     display: none;
 }
 
-
 /* ROMANTIC POLAROID PHOTO GALLERY */
-
 .photo-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 30px;
+    gap: 35px;
     max-width: 680px;
-    margin: 40px auto 0;
+    margin: 45px auto 0;
     align-items: start;
 }
 
 .photo-card {
     background: #ffffff;
-    padding: 12px 12px 18px;
-    border: 1px solid #f2dce2;
+    padding: 13px 13px 20px;
+    border: 1px solid #f3e1e5;
     border-radius: 5px;
-    box-shadow: 0 8px 22px rgba(150, 86, 107, 0.12);
+    box-shadow: 0 10px 25px rgba(150, 86, 107, 0.10);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -124,7 +144,7 @@ button:hover {
 
 .photo-card:hover {
     transform: translateY(-7px) rotate(0deg);
-    box-shadow: 0 14px 28px rgba(150, 86, 107, 0.18);
+    box-shadow: 0 15px 30px rgba(150, 86, 107, 0.17);
 }
 
 .photo-card img {
@@ -137,62 +157,20 @@ button:hover {
 
 .photo-card p {
     font-family: 'Great Vibes', cursive;
-    font-size: 23px;
-    color: #96566b;
+    font-size: 25px;
+    color: #a35f76;
     text-align: center;
     line-height: 1.3;
-    margin-top: 15px;
+    margin-top: 16px;
 }
-
-@media (max-width: 600px) {
-    .photo-grid {
-        gap: 16px;
-        margin-top: 28px;
-    }
-
-    .photo-card {
-        padding: 7px 7px 13px;
-    }
-
-    .photo-card p {
-        font-size: 19px;
-    }
-}
-
 
 /* REASONS */
 #reasons {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
-    margin-top: 30px;
+    gap: 15px;
+    margin-top: 35px;
 }
-
-/* MOBILE DESIGN */
-@media (max-width: 600px) {
-    .section {
-        padding: 65px 20px;
-    }
-
-    h2 {
-        font-size: 27px;
-    }
-
-    
-}
-
-/* ROMANTIC TYPOGRAPHY */
-
-
-body {
-    font-family: 'DM Sans', sans-serif;
-}
-
-h1, h2 {
-    font-family: 'Great Vibes', cursive;
-    font-weight: normal;
-}
-
 
 /* ENVELOPE DESIGN */
 .envelope {
@@ -270,3 +248,30 @@ h1, h2 {
     opacity: 0;
 }
 
+/* MOBILE DESIGN */
+@media (max-width: 600px) {
+    .section {
+        padding: 70px 20px;
+    }
+
+    h2 {
+        font-size: 34px;
+    }
+
+    .photo-grid {
+        gap: 18px;
+        margin-top: 30px;
+    }
+
+    .photo-card {
+        padding: 8px 8px 14px;
+    }
+
+    .photo-card p {
+        font-size: 20px;
+    }
+
+    #reasons {
+        grid-template-columns: 1fr;
+    }
+}
