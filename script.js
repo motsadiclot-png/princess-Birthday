@@ -3,9 +3,13 @@
 const openButton = document.getElementById("openButton");
 const mainContent = document.getElementById("mainContent");
 const envelope = document.getElementById("envelope");
+const backgroundMusic = document.getElementById("backgroundMusic");
 
 openButton.addEventListener("click", function () {
+        backgroundMusic.volume = 0.5;
+    backgroundMusic.play();
     envelope.classList.add("open");
+    
     openButton.textContent = "Opening your letter...";
     openButton.disabled = true;
 
